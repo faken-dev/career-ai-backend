@@ -1,0 +1,78 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type Checker
+.mypy_cache/
+.pyre/
+
+# Linter
+.ruff_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# FastAPI
+*.pid
+
+# Uploads
+uploads/
+media/
+
+# Redis dump
+dump.rdb
+
+# Temporary files
+tmp/
+temp/
+
+# Secrets
+secrets/
+credentials.json
+service-account.json
+
+# Docker
+docker-compose.override.yml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache
+.cache/
